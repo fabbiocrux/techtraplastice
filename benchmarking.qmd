@@ -41,7 +41,7 @@ listing:
   image-placeholder: Blog-sidebar.jpg
   image-align: right
   image-height: 250px
-  page-size: 5
+  page-size: 6
   grid-columns: 3
   max-description-length: 200
 
@@ -59,7 +59,6 @@ listing:
   page-size: 5
   grid-columns: 3
   max-description-length: 200
-
 ---
 
 
