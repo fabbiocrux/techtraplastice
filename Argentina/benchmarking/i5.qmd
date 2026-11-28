@@ -1,9 +1,9 @@
 ---
-title: "Campo Limpio"
-pagetitle: "Campolimpio"
-description: "Campo Limpio operates at the post-consumer stage of the agricultural plastics value chain. "
+title: "Botellas de Amor"
+pagetitle: "Botellas de Amor"
+description: "Botellas de Amor"
 image: "i5-botellas-de-amor-arg.png"
-image-alt: "Campolimpio"
+
 
 
 categories: 
