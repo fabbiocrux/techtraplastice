@@ -1,16 +1,11 @@
 ---
-title: "Campo Limpio"
-pagetitle: "Campolimpio"
-subtitle: "Campo Limpio operates at the post-consumer stage of the agricultural plastics value chain. "
-image: "figures/i1-campo-limpio-arg.png"
-image-alt: "Campolimpio"
-
-description: "."
+title: "Redciclach: Smart collection containers"
+pagetitle: "Redciclach: Smart collection containers"
+description: "Operating; expansion reported"
+image: "i14-redciclach-ch.png"
 
 categories: 
-- Argentina
-- Reuse
-- Mechanical Recycling
+- Chile
 
 date: 11/04/2026
 date-modified: last-modified
@@ -20,22 +15,14 @@ about:
   image-width: 15em
   id: hero-heading
   links:
-    - icon: github
-      aria-label: GitHub
+    - icon: link
       href: https://github.com/fabbiocrux
-  #   - icon: linkedin
-  #     aria-label: "LinkedIn"
-  #     href: https://linkedin.com/in/fabbiocrux
-    - text: "{{< ai orcid >}}"
-      href: https://orcid.org/0000-0001-8602-0974
-  #   - text: "{{< ai google-scholar >}}"
-  #     aria-label: "Google Scholar"
-  #     href: https://scholar.google.com/citations?user=8Cuoaf4AAAAJ&hl=en
-
+  
 ---
 
 :::{#hero-heading}
 
 :::
+
 
 
