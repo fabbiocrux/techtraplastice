@@ -17,8 +17,7 @@ date-format: long
 metadata-files:
   - _metadata.yml
 bibliography:
-  - assets/D1.3.bib
-  - assets/Zotero.bib
+  - assets/library.bib
 csl: assets/journal-of-cleaner-production.csl
 fig-align: center
 format:
@@ -672,8 +671,9 @@ They also highlight the importance of how recycling actors are incorporated into
 
 
 This chapter presents 29 international plastic recovery and recycling experiences. 
-The review complements the initiatives from Argentina, Chile and Colombia examined in Chapter @sec-manuel.
+The review complements the initiatives from Argentina, Chile and Colombia examined in Chapter @sec-pucv.
 It deliberately includes different regulatory frameworks, governance arrangements, operating scales and implementation conditions, rather than exclusively successful practices.
+A collaborative work in TechTraPlastiCE is implemented with external expert [@mateu2026] to improve the benchmark to the needs of the TechTraPlastiCE partners.
 
 The results are presented through five families: deposit-refund systems; mature extended producer responsibility schemes; inclusive recycling and waste pickers; private and technological innovation; and valorisation and new value chains. 
 These families group experiences according to their dominant mechanism or organising focus and may overlap. 
@@ -989,3 +989,34 @@ This perspective provides a practical foundation for strengthening university-in
  
 
 # References
+
+:::{#refs}
+
+:::
+
+\appendix
+
+
+# Annexes
+
+			
+
+
+## Questionnaire for the Identification and Analysis of Key Plastic Reuse and Valorization Initiatives {#sec-quest}
+
+
+
+\includepdf[scale=0.8, 
+pagecommand={\pagestyle{fancy}}, frame=true, pages=-]{annex/3.1/PUCV.pdf}
+
+
+
+
+
+
+
+
+\includepdf[landscape=false,  delta=2 2, frame=true,  nup=2x4, pagecommand*={\pagestyle{fancy} \section{Presentation of the 29 International Plastic and recycling practices }},
+pagecommand={\pagestyle{fancy}}, scale=0.75, pages=-]{annex/3.1/Mateu-Bogotá 2026.pdf}
+
+
