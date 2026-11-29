@@ -1,5 +1,5 @@
 ---
-title: "Benckmarking Study"
+title: "Benchmarking Study"
 subtitle: "WP3 Multi-actor collaborations for just and safe plastic’s circular economy "
 title-block-banner: false
 last_update: 2026-11-24

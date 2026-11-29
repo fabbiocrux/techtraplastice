@@ -1,7 +1,7 @@
 ---
 title: D3.1 Benchmarking study
-WP_num: WP2
-WP: "WP2: Development of a networked portfolio"
+WP_num: WP3
+WP: "WP3: Multi-actor collaborations for just and safe plastic’s circular economy"
 Description: The identified problems involving multi-actors visions and roles are foreseen to be problems that are also faced in other countries and cities. The benchmarking will help to find inspiration in how similar multilevel problems have been approached to start identifying clues of actions. The benchmarking study will be structured as a public document available for all the partners.
 Responsible: Pontifica Universida Catolica de Valparaiso \& Columbus Association
 Dissemination: Public
@@ -9,7 +9,8 @@ Date-delivrable: Nov 30/2026
 Quality: D3.1.tex
 author: 
   - Eng. Sandra Ponce (PUCV),&nbsp; Prof. Carlos Carlesi Jara (PUCV), &nbsp; Prof. Rolando Chamy (PUCV).
-  - PhD. Kelly Henao (Columbus), Cecilia Valdés (Columbus), Daniel Samoilovich (Columbus)  
+  - PhD. Kelly Henao (Columbus), Cecilia Valdés (Columbus), Daniel Samoilovich (Columbus)
+  - Eng. Manuel Alberto Mateu (External expert)   
   - Prof. Fabio Cruz (UL).
 date: today
 date-format: long
@@ -57,8 +58,10 @@ The scope of this report is twofold.
 In a first hand, a comprehensive analysis of the socioeconomic impacts of plastic reuse initiatives in Argentina, Chile, and Colombia is identified and analyzed including aspects such as including the state of norms and processes, job creation, income generation, and economic empowerment, particularly among marginalized communities. 
 In a second hand, the analysis is complemented by an exploration of how such challenges have been solved in other parts of the world (European countries, Africa, etc.) to inspire action possibilities in preparation for the Search conferences task and for the development of the *Work Package 4 Pilot projects implementation*.  
 
-A total of 54 experiences were mapped at the international level. Particularly, twenty-five initiatives were found in Latin America  --Argentina (9), Chile (10), and Colombia (6)--, based on a tailored questionnaire for the three countries. 
-The rest of experiences (29) were mapped at the rest of the world where information was collected through a specific protocol of analysis. To better understand,  the whole set of experiences were organized into five families, each recorded in a standardized three-block record sheet and analysed against the seven-stage recovery chain. 
+The study brings together 54 documented records: 25 from Argentina (9), Chile (10) and Colombia (6), collected through a questionnaire coordinated by the participating universities, and 29 international experiences documented by an external expert through a separate review protocol. 
+**The international experiences were organised into five families**, recorded in standardised three-block sheets and analysed across seven recovery-chain stages. 
+**The two contributions are read through the plastics value-chain framework introduced in @sec-pvc**.
+The TriCiclos case is documented in both contributions with different geographical scopes: its Chilean operation in the national assessment and its deployment outside Chile in the international review. 
 
 Regarding the experiences found in Argentina, Colombia and Chile, the total set of experiences cover packaging reuse, plastic-waste collection and recycling, industrial valorization, and technology development.  Twenty-three cases directly address the management, prevention, reuse, or transformation of plastic waste.  Across the three countries, the cases point to several recurring enabling conditions: 
 
@@ -67,13 +70,9 @@ Regarding the experiences found in Argentina, Colombia and Chile, the total set 
 3. The existence of regulation, infrastructure, or a validated technology is not sufficient on its own. Chilean refilling cases, Argentine industrial and municipal cases, and Colombian recycling ventures illustrate different vulnerabilities, from commercial dependence and dispersed logistics to certification barriers and exposure to virgin-material prices.
 4. The distinction between technological progress, operational scale, and long-term viability is central to the findings. Some projects remain at research or pilot stage; others operate commercially but face financial pressure; still others have closed or were never implemented. 
 
-On the other hand, from the twenty-nine international experiences, three cross-cutting findings complemented the perspectives found in Colombia, Chile: 
 
-(i) the points on ‘communication’ and ‘separation at source’ remain as major pain points at the value chain. 
-
-(ii) circular economy systems that partially fail because of an imbalance between push (supply-side) and pull (demand-side) forces. Nevertheless, reference systems institutionalize both. 
-
-(iii) the sorting and marketing stages concentrate well-designed mechanisms with very little independent performance evidence — a gap in the literature that the Deliverable 5 benchmarking can help to fill.
+The 29 international experiences complement the findings from Argentina, Chile and Colombia through five families of practices. They illustrate financial incentives for container return; producer-financed recovery arrangements; different conditions of waste-picker participation; private and technological mechanisms connecting collection with industrial demand; and routes for transforming recovered plastics into materials and products. 
+Together, they highlight the importance of financing, traceability, clear responsibilities, material quality and identifiable markets. 
 
 In general, it is recommended that before scaling any resulting reuse action, it is required to match technologies to real demand, designing viable logistics and cost-sharing arrangements, validating materials and market access, including recovery actors appropriately, and testing resilience. They also identify practical roles for universities as research partners, independent testing and certification-support institutions, living laboratories, conveners, and technology-transfer facilitators. 
 
@@ -82,7 +81,7 @@ Overall, the findings provide a comparative understanding of the factors that sh
 
 
 
-# Introduction
+# Introduction {#sec-intro}
 
 
 TechTraPlastiCE project aims to implement a multi-actor approach to a just and safe plastic’s circular economy in the context of Colombia, Chile, and Argentina. 
@@ -92,15 +91,14 @@ The benchmarking will help to find inspiration in how similar multilevel problem
 1. **Advances in the reuse challenge in the context of Colombia, Chile, and Argentina.**
 2. **Global benchmarking on strategies in the rest of the world, including Europe, Africa, and other countries of Latin America.**
 
-These two perspectives aim to give the TechTraPlastiCE consortium a baseline of initiatives that have been implemented with a multicriteria grid lecture. 
-In order to understand the advances, the following section will define the plastic value chain in the frame of circular economy practices and the typology of .
+These two contributions provide the consortium with documented initiatives and practical lessons for discussion. The following section introduces the plastics value-chain framework used to interpret their contributions. 
+Chapter @sec-pucv examines the initiatives documented in Argentina, Chile and Colombia, while Chapter @sec-manuel presents the international experiences grouped into five families.
 
 
 
 
 
-
-## Plastic Value Chain at the Circular Economy
+## Plastic Value Chain at the Circular Economy {#sec-pvc}
 
 
 The lifecycle of polymer materials [@johansen2022] can be described by the scheme in Fig. @fig-pvc from the extensive polymer science literature [@ragaert2017; @singh2017c]. 
@@ -171,7 +169,7 @@ Each case receives a position on each axis:
  -->
 
 
-# Reuse Action Clues in Argentina, Chile and Colombia
+# Reuse Action Clues in Argentina, Chile and Colombia {#sec-pucv}
 
 The task T3.1, Reuse Action Clues, forms part of Work Package 3 of the TechTraPlastiCE project and examines how plastic circular-economy initiatives are initiated, implemented, sustained, and potentially transferred across Argentina, Chile, and Colombia. 
 
@@ -670,40 +668,34 @@ They also highlight the importance of how recycling actors are incorporated into
 
 
 
-# Comparative analysis of effective  plastic reuse and recovery practices at the rest of the World.
+# International plastic recovery and recycling practices {#sec-manuel}
 
 
-This section presents a comparative analysis of international plastic reuse and recovery practices developed by an external expert to the consortium. 
-The first one built a universe of 29 international experiences organised into five families, each recorded in a standardised three-block record sheet and analysed against the seven-stage recovery chain. 
-This work focuses on complementarity, replicability and lessons learned that the international cases can offer to Argentina, Chile and Colombia, analysed in the previous section. 
+This chapter presents 29 international plastic recovery and recycling experiences. 
+The review complements the initiatives from Argentina, Chile and Colombia examined in Chapter @sec-manuel.
+It deliberately includes different regulatory frameworks, governance arrangements, operating scales and implementation conditions, rather than exclusively successful practices.
 
-The second one develops the comparative framework — a five-axis typology, a stage-coverage matrix graded under a strict criterion, the push/pull dimension, and a matrix of dimensions and indicators aligned with the Search Conferences task of Work Package 3 — and, on that basis, proposes a shortlist of 13 candidate cases (7 representative and 6 innovation cases). 
+The results are presented through five families: deposit-refund systems; mature extended producer responsibility schemes; inclusive recycling and waste pickers; private and technological innovation; and valorisation and new value chains. 
+These families group experiences according to their dominant mechanism or organising focus and may overlap. 
+Read through the value-chain framework in Section @sec-pvc, they help identify mechanisms and implementation conditions relevant to the project’s local discussions. The table retains previous categorizations of recovery-stage assessments and push/pull classification as supporting information.
 
-Three cross-cutting findings were identified in this report: 
-
-* (i) under the strict grading criterion, the gaps in the universe — communication and separation at source — coincide with the weakest stages in the region
-* (ii) systems that partially fail do so because of an imbalance between push (supply-side) and pull (demand-side) forces, while reference systems institutionalize both
-* (iii) the sorting and marketing stages concentrate well-designed mechanisms with very little independent performance evidence — a gap in the literature that benchmarking can help to fill. 
 
 
 ## Framing and Methodological approach
 
 
-The survey was structured around two foundational decisions, documented in detail in the methodological note in the next sections. 
+The international review deliberately excludes the national assessments of Argentina, Chile and Colombia. Uruguay is included as a comparable Latin American context, and TriCiclos is documented through its deployment outside Chile.
+Each experience was recorded in a standardised sheet covering identification, analysis by recovery stage, and sources and verification. Seven-stage recovery-chain analysis provides the basis for the columns in Table 3.1. It is a more detailed reading of recovery activities, rather than an alternative to the five-stage plastics value-chain framework introduced in Section 1.1.
+The seven recovery-chain stages are:
 
-1. the universe is international, with the deliberate exclusion of Argentina, Chile and Colombia. Uruguay is included as a comparable Latin American context, and TriCiclos is recorded through its regional deployment outside Chile. 
-2. Every experience is analysed against the seven-stage recovery chain, which serves as the common unit of analysis and reveals each case's partial coverage as an analytical datum in its own right.
+1. Communication: awareness-raising and citizen habit formation.
+2. Separation at source.
+3. Capture and logistics.
+4. Sorting.
+5. Marketing of recyclables.
+6. Valorisation.
+7. Business models and innovation.
 
-Seven-stage recovery chain:
-
-1. communication: Awareness-raising and citizen habit formation; who funds and delivers it
- 
-2. separation at source;
-3. capture and logistics; sorting; 
-4. marketing of recyclables; 
-5. valorisation; 
-6. business models 
-7. innovation, 
 
 
 
@@ -720,23 +712,20 @@ The nature of each initiative was evaluated according to two perspectives:
 
 Each case is classified by its balance: integrated, push-dominant, pull-dominant, facilitator or imbalanced (push without pull / pull without push). 
 
-The reading hypothesis emerging from the universe is that **systems that partially fail do so through imbalance**. For example: 
-
-  1. Push without pull where it mobilises material and people towards circuits without a market;
-  2. Pull without push: only draws the valuable material and orphans the rest.
-  3. Reference systems where both forces are integrated. 
+The balance between supply-side and demand-side instruments is an additional hypothesis for interpreting the cases. 
+Collection incentives may mobilise materials without ensuring viable outlets, while demand concentrated on valuable materials may leave other plastics without recovery options. 
+The classification supports discussion of how collection arrangements connect with processing and markets; it does not establish a single cause of success or failure across the experiences.
 
 
-## Results in Rest of the World
+## Results of the international review
 
-The universe does not gather the 29 “best” cases; it deliberately covers the space of variation required by the terms of reference — socio-economic contexts, regulatory frameworks, levels of formalisation, governance models and operating scales. 
+The international review covers 29 experiences selected to reflect different socio-economic contexts, regulatory frameworks, levels of formalisation, governance arrangements and operating scales. 
+It includes established systems, emerging technologies and experiences with documented implementation difficulties. The five families comprise four deposit-refund cases, five mature EPR cases, six inclusive-recycling cases, five private and technological innovation cases, and nine valorisation and new-value-chain cases.
 
-It includes counter-cases and partial failures (Ecuador, Brazil, the Zabbaleen), whose value lies precisely in documenting why designs fail. 
-
-
-The final composition also reflects a deliberate adjustment: four redundant cases were removed (two Nordic deposit systems similar to the German benchmark; two European EPR schemes similar to those retained) and the valorisation family was reinforced from four to nine cases, as the critical stage for the regional context.
-
-The following table summarises the full pre-selection. The verification status distinguishes cases cross-checked against 2024–2026 sources (21 of 29) from those pending verification (8, all reserve cases).
+The study identifies 21 cases as verified against sources available and eight as pending verification. 
+Verification status applies to the case record and does not mean that every reported figure has been independently confirmed. 
+The documentation distinguishes consolidated data, estimates and figures supplied by the organisations themselves. 
+Table @tbl-result-manuel summarises the experiences and retains their push/pull classification and recovery-stage assessments.
 
 
 \clearpage
@@ -752,7 +741,7 @@ The following table summarises the full pre-selection. The verification status d
 #| include: true
 #| warning: false
 #| label: tbl-result-manuel
-#| tbl-cap: "Summary of the 25 documented initiatives (status and strategies harmonized for analysis)" 
+#| tbl-cap: "Overview of the 29 international experiences by family, push/pull balance and recovery-chain stage" 
 
 table <- 
     read_excel(here("delivrables/tables/3.1/Tables.xlsx")) |> 
@@ -791,30 +780,143 @@ column_spec(12, width = c("1.5cm"))
 \restoregeometry
 
 
-Each initiative coverage of the seven stages was graded on four levels under two rules: 
+The recovery-stage assessments in Table @tbl-result-manuel reproduce the following four-level scale. 
+A *'High'* rating requires a central intervention supported by independently documented or official, cross-checked performance evidence. Organisation-reported data alone do not support a High rating, and cases pending verification receive at most a provisional Medium.
 
-1. “High” grade requires performance documented by an independent or official or  cross-checked source — a well-designed mechanism without independent metrics grades 
-2. “Medium”, and self-reported data from the organisation itself cannot sustain a “High”; (ii) cases not yet verified carry at most a provisional “Medium”. 
+- **High**: central intervention with independently documented or official, cross-checked performance evidence.
+- **Medium**: relevant intervention whose performance is not independently documented, or is partial or heterogeneous; also the provisional maximum for cases pending verification.
+- **Low**: marginal or weak intervention.
+- **Out of scope**: the stage falls outside the case’s perimeter.
 
-3. The full re-grading of the universe under these rules (78 downgrades relative to the working version) restores the scale's discriminating power.
+These ratings are documented in expert judgements. 
+They should not be read as directly comparable measurements of effectiveness, and an activity outside a case’s scope is not necessarily a shortcoming.
+
 
  
 
 ### Family A — Deposit-refund systems (DRS)
+***Economic incentives connecting consumption with container recovery***
 
-Deposit-refund systems attack the chain through the direct economic incentive to the consumer: the container is worth money, and so it comes back. They are the instrument with the highest documented return rates, and the four selected cases cover the spectrum without redundancy: the German technical benchmark (which also documents the Norwegian performance-modulated eco- fee), the fast Lithuanian implementation, the Australian community model, and the Ecuadorian fiscal experiment — Latin America's only one, with its design lessons.
+Deposit-refund systems operate through a direct economic incentive: the container is worth money, and so it comes back. 
+The four cases illustrate the German technical benchmark, rapid Lithuanian implementation, the Australian community model and the Ecuadorian redeemable tax. They connect consumption with collection, returning containers to the recovery chain.
+
+Germany’s €0.25 deposit supports return rates of 96–99%, with relatively clean material enabling high-quality bottle-to-bottle recycling (Federal Environment Agency, April 2026, as cited by Mateu). 
+
+Lithuania increased PET returns from 34% before implementation to 74.3% in the first year and 91.9% in the second; the technology provider financed return machines through a per-container fee (TOMRA; Interreg Europe/USAD). 
+
+South Australia’s depots accept deliveries from individuals, informal collectors and community organizations. Ecuador’s USD 0.02 redeemable tax stimulated collection, but reported recovery exceeding domestic bottled volumes revealed cross-border reimbursement claims and weaknesses in verification (WIEGO/SRI, 2022).
 
 
-Lesson for the project. The case shows the instrument's ceiling and also its blind spot: the design excludes the informal actor (although a subsistence circuit collecting abandoned containers exists), and the unreturned material — barely 4% — remains as revenue retained by industry. For AR/CL/CO it is the technical benchmark against which to measure any DRS. A design variant worth noting (Norway/Infinitum): a producer eco-fee modulated by the system's collective return rate, aligning private interest with collective performance.
+::: {.callout-note title="Lesson for the project"}
+
+The cases provide different design references: high-quality recovery in Germany, infrastructure financing in Lithuania and community participation in Australia. 
+Ecuador demonstrates that a financial incentive without effective traceability generates leakage. Waste-picker participation depends on the collection architecture rather than on the incentive alone.
+
+:::
+
+
+
 
 
 ### Family B — Mature EPR schemes
 
+***Producer responsibility as a framework for financing and coordinating recovery***
+
+Extended producer responsibility (EPR) schemes with decades of operation provide evidence on what EPR funds and what it does not. France, Italy, Japan, South Korea and Taiwan illustrate arrangements for distributing the costs and responsibilities of separation, collection and recycling, with some instruments also influencing packaging design. Across the plastics value chain, these arrangements connect decisions made before products enter the market with the financing and organization of their subsequent collection and recycling.
+France’s Citeo illustrates eco-modulation: it adjusts producer contributions according to packaging characteristics.  It also provides an expectation-setting comparison: an estimated 73% recycling rate for all packaging at the close of 2025, but only 27% for plastics in 2023 (Citeo, 2025–2026). EPR funds waste management; the technical recyclability of plastics additionally requires technological development.
+
+Italy’s ANCI-CONAI Agreement pays municipalities according to material quantity and quality: €648 million was transferred in 2019, with more than 92% of municipalities under agreement (CONAI). Japan explicitly divides responsibilities between households, municipalities and producers. South Korea combines EPR with household charges for mixed waste. Taiwan’s producer-financed Recycling Fund supports recovery where material revenues do not cover costs; the programme reports 56.4% household recycling (Taiwan Ministry of Environment). These cases demonstrate the importance of sustained financing and clear responsibilities, alongside processing capacity and markets.
+
+
+::: {.callout-note title="Lesson for the project"}
+
+France’s eco-modulation, Italy’s quality-based municipal payments and Taiwan’s support for low-value materials offer concrete financing instruments, while Japan illustrates the importance of assigning responsibilities clearly across the chain. The French case also calibrates expectations: EPR finances waste management, but improving plastic recyclability additionally requires 
+
+:::
+
+
+
+
 ### Family C — Inclusive recycling and waste pickers
+
+***The role and conditions of participation of waste pickers***
+
+This family focuses on waste pickers and the arrangements through which they participate in material recovery. It includes cooperative ownership in SWaCH, nationwide legal recognition in Brazil, Uruguay’s EPR with clasificadores, informal recovery by the Zabbaleen, Brazilian civic-digital innovation and Mexico’s voluntary industry-led collection. 
+
+Their activities concentrate on collection, sorting, and material sales, sometimes extending into processing.
+SWaCH’s approximately 3,900 members—70% women—serve around 900,000 households in Pune through a municipal agreement, household fees and material sales. 
+Estimated municipal savings reach USD 12.5 million annually (Stanford Social Innovation Review; Centre for Public Impact). 
+
+Brazil illustrates the implementation gap: despite legal recognition, only 1.7% of independent collectors reportedly sell to cooperatives, and 70% earn less than R$1,100 monthly (CEMPRE, Ciclosoft 2023). Cataki supports independent collectors by connecting approximately 5,000 active collectors across more than 2,000 cities with waste generators (institutional figures; Terra, 2024). ECOCE, by contrast, relies on informal collection without formally integrating collectors into its scheme. Uruguay connects organized classifiers with packaging recovery, while the Zabbaleen demonstrate capabilities developed through longstanding community activity. 
+
+
+
+::: {.callout-note title="Lesson for the project"}
+
+SWaCH demonstrates an organizational pathway from collective representation to cooperative service provision and municipal agreement. 
+Brazil shows that legal recognition requires effective implementation, while Cataki offers a mechanism for reaching independent collectors. 
+The Zabbaleen highlight the importance of integrating existing recovery capabilities when reforming waste-management systems. 
+
+For TechTraPlastiCE, ***the central lesson is to examine not only whether waste pickers participate, but on what terms***. Recognition, remuneration, access to buyers, organizational capacity and continuity of work shape whether recovery arrangements translate into meaningful improvements for those involved.
+
+:::
+
+
+
 
 ### Family D — Private and technological innovation
 
+***Business and coordination mechanisms connecting recovered materials with industrial demand***
+
+This family brings together enterprises and platforms that address practical barriers between waste generation, collection and industrial recycling. 
+
+Five market models connect informal collection with industrial demand: traceable incentives in Plastic Bank, direct purchasing in Mr. Green Africa, low-cost logistics in Wecyclers, digital integration and material-quality improvement in Banyan Nation, and regulatory-compliance services in Recykal. 
+
+Together, they combine different approaches to incentives, logistics, purchasing, material quality, and transaction records. 
+Their contribution to the value chain lies in improving connections between dispersed sources of recyclable material and the organizations able to process or purchase it.
+
+Plastic Bank markets “Social Plastic” at a premium linked to its social attributes and traceability. Mr. Green Africa purchases directly from approximately 6,000 registered collectors at published prices, with digital payment but without an employment relationship (Global Innovation Fund; company information, partly requiring cross-checking). 
+
+Wecyclers combines cargo bicycles with household rewards through SMS. Banyan Nation maps informal aggregators and applies cleaning technology to produce higher-quality recycled resin; its plant has a capacity of 12,000 tonnes annually, while its resin reportedly costs 10–25% more than virgin material (Forbes India; Packaging South Asia, 2023). Recykal connects suppliers, recyclers and brands, documenting transactions required for EPR compliance.
+
+
+::: {.callout-note title="Lesson for the project"}
+
+These cases show that innovation can involve organizing transactions and material flows as well as developing equipment. 
+
+Banyan Nation demonstrates contextual research and development that opens higher-value markets; Recykal shows how regulatory requirements create demand for coordination and verification services. 
+
+Other models depend on brand commitments or investment capital. Improved purchasing arrangements should be distinguished from employment formalisation or guaranteed social protection. 
+
+:::
+
 ### Family E — Valorisation and new value chains
+
+***Routes and enabling conditions for turning recovered plastics into usable materials and products***
+
+This family examines how recovered plastics acquire productive and commercial uses, ranging from small workshops to industrial facilities. 
+
+Precious Plastic (open-source micro-recycling) and Gjenge Makers illustrate decentralized processing and local product development; PetStar demonstrates bottle-to-bottle recycling and CRDC/RESIN8 connects mixed-plastic recovery with construction applications. 
+
+Carbios, Eastman, Mura and UBQ explore different processing routes and material outputs. TriCiclos contributes through assisted collection points that support separation, user learning and connections with subsequent recovery activities.
+
+Precious Plastic’s self-reported sample of 184 organizations—approximately 9% of the organizations registered on its community map—recorded more than 1,400 tonnes recycled and USD 3.7 million in aggregate income in 2023 (Impact Survey 2024). 
+Gjenge Makers manufactures plastic-and-sand pavers, while PetStar benefits from demand from its owner bottlers. CRDC/RESIN8 connects mixed-plastic processing with a construction-sector partner. 
+Eastman began production in March 2024 at its 110,000-tonne annual-capacity facility; Carbios postponed commissioning of its planned 50,000-tonne facility from 2026 to the first half of 2028, pending financing (Eastman; Carbios, December 2025).
+
+
+
+::: {.callout-note title="Lesson for the project"}
+
+Precious Plastic offers an accessible technology-transfer model for university workshops and cooperative ventures. 
+
+Gjenge Makers and CRDC illustrate the importance of products with identifiable markets and industrial partners. Eastman and Carbios distinguish operating technology from deployment risk, while TriCiclos provides an assisted-separation approach suitable for campus pilots. 
+
+UBQ introduces a further question for project discussions: how processing mixed waste could affect the roles of existing collectors and sorters. 
+
+These pathways differ in material supply requirements, investment needs, operating scale and technological maturity; their transferability therefore requires assessment in the receiving context.
+
+:::
 
 
 
@@ -823,8 +925,10 @@ Lesson for the project. The case shows the instrument's ceiling and also its bli
 
 # Reuse Action Clues: Transferable Lessons for Latin America
 
-The comparative analysis of initiatives in Argentina, Chile, and Colombia provides practical lessons for the development and implementation of circular economy solutions. 
-These Reuse Action Clues draw on both established and discontinued experiences, identifying considerations that can help anticipate implementation barriers, strengthen collaboration, and support long-term continuity.
+
+The analysis of initiatives in Argentina, Chile and Colombia, complemented by the 29 international experiences grouped into five families, provides practical lessons for developing and implementing circular economy solutions. 
+
+These Reuse Action Clues draw on established systems, emerging technologies and discontinued or constrained initiatives to identify implementation conditions, collaboration arrangements and risks relevant to the project.
 
 ## Action clues supported by cross-country evidence
 
@@ -834,39 +938,45 @@ Circular solutions should be developed with a clear understanding of who will us
 RFG (i6) illustrates how an identified institutional buyer can facilitate industrial adoption, while EkoRed (i25) and Reciclene (i24) connect recycling activities with established manufacturing applications. 
 These experiences highlight the importance of considering market requirements alongside technological development.
 
+The international cases extend this finding. PetStar (E2) links recycled-PET production with demand from its owner bottlers, while CRDC/RESIN8 (E9) connects mixed-plastic recovery with a construction-sector partner. Eastman (E5) provides a contrasting example: the study reports that some customers returned to virgin resin on price, illustrating the vulnerability of voluntary demand.
+
 ### Design collection and recovery systems around realistic material flows
 
 Before implementation, initiatives should assess the availability, quality, location, and seasonality of recoverable materials, together with the logistics required to collect and process them. 
 LEIND–Qactus (i16) illustrates the difficulties associated with insufficient material volumes and unresolved transportation arrangements, while CampoLimpio Chile (i19) demonstrates the challenges of operating recovery networks across dispersed territories.
 
-#### Integrate technical validation, certification, and market requirements
+### Integrate technical validation, certification, and market requirements
 
 Developing a functional technology does not necessarily ensure its adoption. SUMI (i17) and Palmeta (i13) demonstrate the importance of addressing product performance and certification requirements during technological development. In Argentina, RFG (i6) illustrates how technical standardization can facilitate the introduction of recycled-plastic products into established industrial applications.
 
-#### Establish viable financing arrangements and anticipate operational risks 
+### Establish viable financing arrangements and anticipate operational risks 
 
 Financing mechanisms should reflect the nature and development stage of each initiative, while ensuring that recurring operational costs can be covered. 
 Producer-financed systems such as ReSimple (i15) differ substantially from commercial ventures and publicly supported research projects. Experiences such as Algramo (i10), ECOPEK (i2), and GIRSU Viedma (i4) further highlight the importance of anticipating changes in market conditions, funding availability, and stakeholder commitments.
 
-#### Build partnerships around complementary capabilities and clear responsibilities
+Italy’s CONAI/COREPLA system (B4) illustrates producer-financed municipal payments calibrated by the quantity and quality of material delivered. Taiwan’s Recycling Fund (B7) supports recovery where material-sale revenues do not cover costs. Carbios (E3), whose commissioning was postponed pending financing, further distinguishes technological development from funded industrial deployment.
+
+### Build partnerships around complementary capabilities and clear responsibilities
 
 Effective collaboration requires more than shared environmental objectives. Partners should establish their respective contributions, responsibilities, incentives, and arrangements for managing costs and risks. 
 University-industry collaborations such as SUMI (i17) and Palmeta (i13) demonstrate the value of combining research and manufacturing capabilities, while Redciclach (i14) illustrates the role of institutional environments in supporting early-stage implementation.
 
-#### Incorporate material quality, traceability, and circular design considerations 
+### Incorporate material quality, traceability, and circular design considerations 
 
 Recovery systems should be designed according to the technical requirements of subsequent recycling or manufacturing processes. EkoRed (i25), Reciclene (i24), and Polyrec (i22) illustrate the importance of material quality and appropriate processing pathways. 
 Complementary strategies such as packaging redesign and traceability can improve the connection between collection activities and the effective reintegration of recovered materials into productive processes.
 
-#### Integrate recycling organizations and communities into implementation strategies
+### Integrate recycling organizations and communities into implementation strategies
 
 The participation of waste pickers, cooperatives, and communities should be considered from the design stage, including their operational roles, access to training, working conditions, and opportunities for organizational development. Initiatives such as ReSimple (i15), EkoRed (i25), and GIRSU Viedma (i4) illustrate different forms of integration, while Fundación Garrahan (i3) demonstrates the importance of community networks in sustaining material recovery activities.
 
-#### Monitor results to support improvement and future replication
+The international review distinguishes different conditions of participation. SWaCH (C1) combines cooperative ownership, a municipal agreement, household fees and material sales. Brazil’s national framework (C2) illustrates the gap that can persist between legal recognition and working conditions, while Cataki (C5) connects independent collectors with waste generators. These cases support examining remuneration, organisational capacity and continuity of work alongside participation itself.
+
+### Monitor results to support improvement and future replication
 
 Initiatives should establish indicators that reflect their specific circular economy strategy, including material recovery, reuse cycles, recycled-content incorporation, operational performance, and social outcomes. Experiences such as EcoCarga (i12), Reciclene (i24), and Redciclach (i14) illustrate different ways of documenting circular economy results. Monitoring should support operational learning and decision-making, rather than focusing exclusively on the volume of materials collected or processed.
 
-### Conditions for transfer and specific university contributions
+## Conditions for transfer and specific university contributions
 
 Although these lessons are relevant across the three countries, their application depends on local regulatory frameworks, industrial capabilities, infrastructure, market conditions, and stakeholder networks. Replicating a successful initiative therefore requires adapting its operational and organizational arrangements to the receiving context, rather than transferring a technology or business model without modification.
 
@@ -874,8 +984,6 @@ For TechTraPlastiCE, the findings highlight several opportunities for universiti
 
 Ultimately, the Reuse Action Clues emphasize that effective circular economy solutions must be developed as integrated systems, connecting technological capabilities with viable operational models, stakeholder participation, and local implementation conditions. 
 This perspective provides a practical foundation for strengthening university-industry collaboration and supporting future circular economy initiatives in Latin America.
-
-
 
 
  
