@@ -303,11 +303,16 @@ Given the diversity of initiatives and information sources, the analysis was qua
 ## Results in Argentina, Chile and Colombia
 
 Table @tbl-results presents the initiatives included in the comparative assessment, using a unique identifiers. 
+@fig-bench  illustrates an overview of the benchmark that will put on the TechTraPlastiCE website as ajor output for the consortium and the general public.
 
 The study included 25 documented questionnaires: nine from Argentina, ten from Chile, and six from Colombia. 
 These were selected to capture a diversity of circular economy approaches, organizational models, and implementation experiences.
+The completed questionnaires are provided in Annex @sec-quest for further details on each initiative.
 
-The completed questionnaires are provided in Annex B for further details on each initiative.
+
+![Benchmarking on the Reuse Actions at [https://wp6.techtraplastice.eu/benchmarking](https://wp6.techtraplastice.eu/benchmarking). Work in progress to fully update with the advances of WP3 of TechTraPlastiCE](figures/3.1/PUCV-00.png){#fig-bench fig-alt="benchmakr TechTraPlastiCE" width="85%"}
+
+
 
 
 
@@ -683,18 +688,23 @@ Read through the value-chain framework in Section @sec-pvc, they help identify m
 
 ## Framing and Methodological approach
 
-
 The international review deliberately excludes the national assessments of Argentina, Chile and Colombia. Uruguay is included as a comparable Latin American context, and TriCiclos is documented through its deployment outside Chile.
-Each experience was recorded in a standardised sheet covering identification, analysis by recovery stage, and sources and verification. Seven-stage recovery-chain analysis provides the basis for the columns in Table 3.1. It is a more detailed reading of recovery activities, rather than an alternative to the five-stage plastics value-chain framework introduced in Section 1.1.
+
+Each experience was recorded in a standardised sheet covering identification, analysis by recovery stage, and sources and verification. 
+Seven-stage recovery-chain analysis provides the basis for the columns in Table @tbl-result-manuel. It is a more detailed reading of recovery activities, rather than an alternative to the five-stage plastics value-chain framework introduced in Section 1.1.
+
+![Seven-stage recovery-chain analysis](figures/3.1/fig3.png){#fig-seven fig-alt="alt"}
+
+
 The seven recovery-chain stages are:
 
-1. Communication: awareness-raising and citizen habit formation.
-2. Separation at source.
-3. Capture and logistics.
-4. Sorting.
-5. Marketing of recyclables.
-6. Valorisation.
-7. Business models and innovation.
+1. **Communication**: Examines awareness-raising strategies, citizen engagement and the development of sustainable waste management habits.
+2. **Separation at source**: Assesses the extent to which waste generators separate recyclable materials at source, considering mandatory and voluntary mechanisms, including economic incentives, regulatory requirements and socio-cultural drivers.
+3. **Capture and logistics**: Examines the organisation of collection and transportation systems, with particular attention to the coordination between formal and informal waste collectors, collection infrastructure and drop-off points.
+4. **Sorting**: Assesses the level of material classification by plastic type (e.g. HDPE, PET), considering the use of manual and mechanised sorting processes.
+5. **Marketing of recyclables**: Examines the commercialisation channels for recyclable materials, the relationships between market actors and the mechanisms through which prices are determined.
+6. **Valorisation**: Examines the range of strategies and processes through which value is recovered from plastics, from reuse and material recycling to energy recovery.
+7. **Business models and innovation**: Examines the development and consolidation of business models, emerging market demand and opportunities for establishing new value chains through technological, organisational and social innovation.
 
 
 
