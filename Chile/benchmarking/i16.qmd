@@ -2,7 +2,7 @@
 title: "LEIND–Qactus: 3D-printing scraps"
 pagetitle: "LEIND–Qactus: 3D-printing scraps"
 description: "Proposed mechanical recycling to filament"
-image: ""
+image: "i16.png"
 
 categories: 
 - Chile

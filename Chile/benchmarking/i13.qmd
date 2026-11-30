@@ -2,7 +2,7 @@
 title: "Palmeta: Recycled plastic cladding"
 pagetitle: "Palmeta: Recycled plastic cladding"
 description: "Mechanical recycling and new product design"
-image: ""
+image: "i13.png"
 
 categories: 
 - Chile

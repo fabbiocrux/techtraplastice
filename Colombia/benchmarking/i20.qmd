@@ -2,7 +2,7 @@
 title: "Bio-based polyols from oils and UCO"
 pagetitle: "Bio-based polyols from oils and UCO"
 description: "Bio-based polymer precursors (adjacent case)"
-image: ""
+image: "i20.png"
 
 categories: 
 - Colombia
@@ -17,7 +17,7 @@ about:
   id: hero-heading
   links:
     - icon: link
-      href: https://github.com/fabbiocrux
+      href: https://www.sciencedirect.com/science/article/abs/pii/S0263876222002763
   
 ---
 

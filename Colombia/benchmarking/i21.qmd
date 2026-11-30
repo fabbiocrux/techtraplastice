@@ -2,7 +2,7 @@
 title: "Bio-based plasticizers for PVC"
 pagetitle: "Bio-based plasticizers for PVC"
 description: "Bio-based polymer additives (adjacent case)"
-image: ""
+image: "i21.png"
 
 categories: 
 - Colombia
@@ -17,7 +17,7 @@ about:
   id: hero-heading
   links:
     - icon: link
-      href: https://github.com/fabbiocrux
+      href: https://bffrepositorio.unal.edu.co/server/api/core/bitstreams/d7828e20-8643-4f72-b117-4073297256ae/content
   
 ---
 

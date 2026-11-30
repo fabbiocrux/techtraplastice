@@ -2,7 +2,7 @@
 title: "Pyrcom: Plastic-waste pyrolysis"
 pagetitle: "Pyrcom: Plastic-waste pyrolysis"
 description: "Chemical recycling / pyrolysis"
-image: ""
+image: "i23.png"
 
 categories: 
 - Colombia
