@@ -1025,7 +1025,7 @@ pagecommand={\pagestyle{fancy}}, frame=true, pages=-]{annex/3.1/PUCV.pdf}
 
 
 
-## Presentation of the 29 International Plastic and recycling practices {#sec-quest}
+## Presentation of the 29 International Plastic and recycling practices {#sec-manuel-ppt}
 
 \includepdf[landscape=false,  delta=2 2, frame=true,  nup=2x4, 
 pagecommand={\pagestyle{fancy}}, scale=0.75, pages=-]{annex/3.1/Mateu-Bogotá 2026.pdf}
@@ -1034,9 +1034,15 @@ pagecommand={\pagestyle{fancy}}, scale=0.75, pages=-]{annex/3.1/Mateu-Bogotá 2
 
 ## Website on the  of the 29 International Plastic and recycling practices {#sec-website}
 
-A webpage colelcting the experiences of Argentina, Colombia and Chile will be updated as the project evoles. 
+A webpage collecting the experiences of Argentina, Colombia and Chile is being updated. 
 
+:::{layout-ncol=1}
+![Argentina](figures/3.1/Argentina.png){#fig-ar fig-alt="alt" width="50%"}
 
-\includepdf[landscape=false,  delta=2 2, frame=true,  nup=2x4, 
-pagecommand={\pagestyle{fancy}}, scale=0.75, pages=-]{annex/3.1/Mateu-Bogotá 2026.pdf}
+![Colombia](figures/3.1/Colombia.png){#fig-ar fig-alt="alt" width="50%"}
+
+![Chile](figures/3.1/Chile.png){#fig-ar fig-alt="alt" width="50%"}
+
+Benchmarking of Inicitatives that will be updated on TechTraPlastiCE website (https://wp6.techtraplastice.eu/benchmarking.html)
+:::
 
